@@ -1,0 +1,264 @@
+<html lang="fr"><head><script bis_use="true" type="text/javascript" charset="utf-8" data-bis-config="{&quot;blacklistIframeSrc&quot;:[&quot;facebook.com/&quot;,&quot;twitter.com/&quot;,&quot;youtube-nocookie.com/embed/&quot;,&quot;//vk.com/&quot;,&quot;//www.vk.com/&quot;,&quot;linkedin.com/&quot;,&quot;//www.linkedin.com/&quot;,&quot;//instagram.com/&quot;,&quot;//www.instagram.com/&quot;,&quot;//www.google.com/recaptcha/api2/&quot;,&quot;//www.google.com/recaptcha/enterprise/anchor&quot;,&quot;//hangouts.google.com/webchat/&quot;,&quot;//www.google.com/calendar/&quot;,&quot;//www.google.com/maps/embed&quot;,&quot;spotify.com/&quot;,&quot;soundcloud.com/&quot;,&quot;//player.vimeo.com/&quot;,&quot;//disqus.com/&quot;,&quot;//tgwidget.com/&quot;,&quot;//js.driftt.com/&quot;,&quot;friends2follow.com&quot;,&quot;/widget&quot;,&quot;login&quot;,&quot;//video.bigmir.net/&quot;,&quot;blogger.com&quot;,&quot;//smartlock.google.com/&quot;,&quot;//keep.google.com/&quot;,&quot;/web.tolstoycomments.com/&quot;,&quot;moz-extension://&quot;,&quot;chrome-extension://&quot;,&quot;/auth/&quot;,&quot;//analytics.google.com/&quot;,&quot;adclarity.com&quot;,&quot;paddle.com/checkout&quot;,&quot;hcaptcha.com&quot;,&quot;recaptcha.net&quot;,&quot;2captcha.com&quot;,&quot;accounts.google.com&quot;,&quot;www.google.com/shopping/customerreviews&quot;,&quot;buy.tinypass.com&quot;,&quot;gstatic.com&quot;,&quot;secureir.ebaystatic.com&quot;,&quot;docs.google.com&quot;,&quot;contacts.google.com&quot;,&quot;github.com&quot;,&quot;mail.google.com&quot;,&quot;chat.google.com&quot;,&quot;audio.xpleer.com&quot;,&quot;keepa.com&quot;,&quot;static.xx.fbcdn.net&quot;,&quot;sas.selleramp.com&quot;,&quot;1plus1.video&quot;,&quot;console.googletagservices.com&quot;,&quot;//lnkd.demdex.net/&quot;,&quot;//radar.cedexis.com/&quot;,&quot;//li.protechts.net/&quot;,&quot;challenges.cloudflare.com/&quot;,&quot;ogs.google.com&quot;,&quot;//www.ukrnafta.com/data/map/&quot;,&quot;//maps.google.com/maps&quot;,&quot;//www.openstreetmap.org/export/embed.html&quot;,&quot;//www.google.com/maps/d/u/3/embed&quot;,&quot;//itm.ebaydesc.com/itmdesc&quot;,&quot;//books.google.com/books&quot;,&quot;//embed.podcasts.apple.com&quot;,&quot;//www.paypal.com/smartchat&quot;,&quot;//www.centurylink.com/assets/includes/common/sfChatiFrame.html&quot;,&quot;//macmillan-prod-gen.ada.support/embed&quot;,&quot;//macmillan-prod-gen.ada.support/chat&quot;,&quot;//ctl-consumer.my.site.com/&quot;],&quot;whitelistDomainsForPostBody&quot;:[&quot;youtube.com&quot;]}" data-dynamic-id="69d4372c-e3c8-41ec-9618-7b9de9905d8b" src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/200.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Générateur d'excuses - Mode sans répétition 🤯</title>
+    <style>body { margin: 0; }</style><style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0b0b1a, #1a1a2f);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', 'Comic Neue', monospace;
+            padding: 20px;
+        }
+
+        .container {
+            background: rgba(20, 20, 40, 0.7);
+            backdrop-filter: blur(12px);
+            border-radius: 60px;
+            padding: 35px 25px;
+            max-width: 800px;
+            width: 100%;
+            border: 1px solid rgba(255, 200, 100, 0.3);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2rem;
+            background: linear-gradient(135deg, #ffb347, #ff6b3d);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 10px;
+        }
+
+        .badge {
+            background: #222;
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            color: #ffaa44;
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+
+        .excuse-card {
+            background: #0a0a18;
+            border-radius: 40px;
+            padding: 45px 20px;
+            margin: 20px 0;
+            border: 2px solid #ffb347;
+            box-shadow: inset 0 0 15px rgba(0,0,0,0.5), 0 8px 20px rgba(0,0,0,0.3);
+            min-height: 240px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .excuse-text {
+            font-size: 1.6rem;
+            font-weight: bold;
+            color: #ffecb3;
+            line-height: 1.4;
+            font-family: 'Courier New', monospace;
+            transition: 0.1s ease;
+        }
+
+        button {
+            background: radial-gradient(circle at 30% 10%, #ff7e5e, #feb47b);
+            border: none;
+            padding: 14px 35px;
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: #0a0a18;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: 0.1s linear;
+            margin: 10px 0;
+            box-shadow: 0 6px 0 #9b4b2c;
+            font-family: inherit;
+        }
+
+        button:active {
+            transform: translateY(3px);
+            box-shadow: 0 3px 0 #9b4b2c;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-between;
+            background: #00000055;
+            padding: 12px 20px;
+            border-radius: 50px;
+            margin: 15px 0;
+            font-size: 0.9rem;
+            font-weight: bold;
+            color: #ddd;
+        }
+
+        .progress-bar-bg {
+            background-color: #2c2c3a;
+            border-radius: 20px;
+            height: 12px;
+            width: 100%;
+            margin: 15px 0 5px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            background: linear-gradient(90deg, #ffaa44, #ff6b3d);
+            width: 0%;
+            height: 100%;
+            border-radius: 20px;
+            transition: width 0.2s ease;
+        }
+
+        .emoji-footer {
+            font-size: 1.5rem;
+            margin-top: 20px;
+            opacity: 0.7;
+        }
+
+        @media (max-width: 600px) {
+            .excuse-text {
+                font-size: 1.2rem;
+            }
+            h1 {
+                font-size: 1.4rem;
+            }
+            button {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body bis_status="ok" bis_frame_id="309">
+<div class="container">
+    <h1>🎲 GÉNÉRATEUR D'EXCUSES DE MERDE🎲</h1>
+    <div class="badge">A NE PAS UTLISER EN COURS</div>
+
+    <div class="excuse-card">
+        <div class="excuse-text" id="excuseDisplay" style="transform: scale(1);">J'ai ouvert un livre… l'odeur m'a endormi 10h. La lecture tue (le temps).</div>
+    </div>
+
+    <button id="genBtn">🔥GENERER UNE EXCUSE UNIQUE 🔥</button>
+
+    <div class="stats">
+        <span>📦 Reste : <span id="remainingCount">19</span> excuse(s)</span>
+        <span>✔️ Vues : <span id="usedCount">1</span> / <span id="totalCount">20</span></span>
+    </div>
+    <div class="progress-bar-bg">
+        <div class="progress-fill" id="progressFill" style="width: 5%;"></div>
+    </div>
+    
+</div>
+
+<script>
+    // ----- LE PACK DE 20 EXCUSES BIEN GUEZ -----
+    const excusesMaster = [
+        "Désolé, mon cerveau était en mode avion. Sans le Wi-Fi non plus.",
+        "J'ai croisé mon ex, on a parlé 3h de nos plantes vertes. J'ai raté ma vie.",
+        "Un rat m'a volé ma chaussure gauche. J'ai dû négocier avec toute sa famille.",
+        "J'étais à l'heure dans une autre dimension. Ici j'ai pas encore atterri.",
+        "Mon réveil a explosé de haine ce matin. Vrai.",
+        "J'ai voulu ranger mon appart. J'ai trouvé un passage secret vers Narnia. Dur d'en revenir.",
+        "Mon double maléfique a postulé à ma place. Maintenant c'est lui qui doit venir.",
+        "Le frigo m'a fait une thérapie de couple. J'ai dû le quitter.",
+        "J'ai sauvé un ver de terre qui traversait la route. Il m'a raconté sa vie.",
+        "La gravité était en grève ce matin. J'ai flotté jusqu'à 11h.",
+        "Mon chat a pris mon téléphone et a répondu 'Non' à toute ma vie.",
+        "Une poule a traversé la route. Je l'ai suivie pour comprendre son projet. Mystère total.",
+        "J'ai ouvert un livre… l'odeur m'a endormi 10h. La lecture tue (le temps).",
+        "Mon shadow m'a absorbé. Je suis revenu en version démo gratuite.",
+        "J'ai confondu 'dimanche' avec 'mardi lundi jeudi jamais'. Classique.",
+        "Un gars m'a dit 'c'est pas grave' alors j'ai poussé le concept à l'extrême.",
+        "J'ai tenté la méthode pomodoro… j'ai mangé 8 tomates et j'ai rien fait.",
+        "Le wifi était lent donc j'ai écrit une lettre à mon patron. Par pigeon voyageur. Il est perdu.",
+        "Mon slip porte-bonheur était à la machine. Sans lui je ne peux rien faire.",
+        "J'ai croisé mon reflet dans une cuillère. Trop stylé. J'ai pris une pause fierté."
+    ];
+
+    // Variables du "deck"
+    let poolRestant = [];   // ce qu'il reste à piocher
+    let excusesVues = [];   // excuses déjà sorties (dans l'ordre)
+    let totalExcuses = excusesMaster.length;
+
+    // Éléments DOM
+    const excuseDisplay = document.getElementById("excuseDisplay");
+    const remainingSpan = document.getElementById("remainingCount");
+    const usedSpan = document.getElementById("usedCount");
+    const totalSpan = document.getElementById("totalCount");
+    const progressFill = document.getElementById("progressFill");
+    const btn = document.getElementById("genBtn");
+
+    // Initialisation : on remplit le pool restant avec TOUTES les excuses
+    function initPool() {
+        poolRestant = [...excusesMaster];  // copie neuve
+        excusesVues = [];
+        updateStats();
+    }
+
+    // Met à jour l'affichage des stats + barre de progression
+    function updateStats() {
+        const vues = excusesVues.length;
+        const restant = poolRestant.length;
+        remainingSpan.innerText = restant;
+        usedSpan.innerText = vues;
+        totalSpan.innerText = totalExcuses;
+        const percent = (vues / totalExcuses) * 100;
+        progressFill.style.width = percent + "%";
+    }
+
+    // Piocher une excuse sans répétition
+    function piocherExcuseUnique() {
+        // Si plus rien dans le pool -> on recharge tout (fin du cycle)
+        if (poolRestant.length === 0) {
+            // Optionnel : on pourrait afficher un petit message "Cycle terminé, reset !"
+            poolRestant = [...excusesMaster];
+            excusesVues = [];
+            // Petit bonus : on peut afficher un message "Nouveau cycle !"
+            excuseDisplay.style.transform = "scale(0.98)";
+            setTimeout(() => { excuseDisplay.style.transform = "scale(1)"; }, 150);
+        }
+
+        // Choisir un index aléatoire dans le pool restant
+        const randomIndex = Math.floor(Math.random() * poolRestant.length);
+        const excuseChoisie = poolRestant[randomIndex];
+
+        // Retirer l'excuse du pool restant
+        poolRestant.splice(randomIndex, 1);
+
+        // Ajouter aux excuses vues
+        excusesVues.push(excuseChoisie);
+
+        // Afficher l'excuse
+        excuseDisplay.innerText = excuseChoisie;
+
+        // Mettre à jour les stats
+        updateStats();
+
+        // Petite animation de ouf
+        excuseDisplay.style.transform = "scale(1.02)";
+        setTimeout(() => { excuseDisplay.style.transform = "scale(1)"; }, 180);
+    }
+
+    // Événement au clic
+    btn.addEventListener("click", () => {
+        piocherExcuseUnique();
+    });
+
+    // Au chargement : on initialise la pioche et on affiche une première excuse direct
+    initPool();
+    piocherExcuseUnique();  // première excuse sans répétition
+</script>
+
+</body></html>
